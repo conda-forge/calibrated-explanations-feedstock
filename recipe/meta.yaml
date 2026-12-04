@@ -1,5 +1,5 @@
 {% set name = "calibrated-explanations" %}
-{% set version = "1.1.1" %}
+{% set version = "1.1.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/calibrated_explanations-{{ version }}.tar.gz
-  sha256: 4eab9fce4750c35be6dd080755d3cc13bf70b425d926584488fefdedcde99a36
+  sha256: f8e239652c80295db606c3123383aec345cbdc8bd413cebe7b50e1a4bccff72b
 
 build:
   noarch: python
